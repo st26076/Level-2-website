@@ -1,0 +1,144 @@
+/*Code to remove the standard margin around full page*/
+body {
+  margin:0%;
+  padding:0%;
+}
+/*End of code to remove margin*/
+
+
+/*The interesting layouts*/
+.flex {
+  display: flex;
+  gap: 40px;
+  align-items: center
+}
+
+.flex div {
+  flex: 1;
+  text-align: center;
+}
+/*End of code for interesting layouts*/
+
+
+/* Styling for the Collapsable information boxes*/
+.white {
+  flex: 1;
+  color: #100c63;
+}
+
+.darkblue {
+  flex: 1;
+  background-color: #100c63;
+  color: white;
+}
+
+.darkblue .collapsible{
+  background-color: #100c63;
+  color: white;
+  cursor: pointer;
+  padding: 18px;
+  margin: 20px;
+  width:97%;
+  text-align: left;
+  border: none;
+}
+
+.white .collapsible{
+  background-color: white;
+  color: #100c63;
+  cursor: pointer;
+  padding: 18px;
+  margin: 20px;
+  width:97%;
+  text-align: right;
+  border:none;
+}
+
+.darkblue .collapsible:hover {
+  background-color: #373485;
+}
+
+.white .collapsible:hover {
+  background-color: rgb(196, 195, 195);
+}
+
+.content {
+  padding: 18px;
+  display: none;
+  overflow: hidden;
+  font-family: "Comfortaa", sans-serif;
+  font-weight: normal;
+  font-size: 20px;
+  margin: 40px;
+}
+/* End of styling for the collapsable information boxes*/
+
+
+/*@media styling for tablets and iPads*/
+@media (max-width: 768px) {
+
+    .flex {
+      flex-direction: column;
+      gap: 20px;
+    }
+
+    .menu .darkblue .flex, .menu .white .flex {
+      flex-direction: row;
+      align-items: flex-start;
+    }
+
+    .menu .darkblue,
+    .menu .white {
+      width: 100%;
+      box-sizing: border-box;
+      padding: 20px;
+    }
+
+    .menu ul {
+      padding: 0;
+    }
+
+    .darkblue .collapsible,
+    .white .collapsible {
+      width: 90%;
+      margin: 10px auto;
+    }
+
+    .content {
+      font-size: 18px;
+      margin: 20px;
+      padding: 12px;
+    }
+
+}
+/*End of @media styling for tablets and iPads*/
+
+/*@media styling for phones and cellular devices*/
+@media (max-width: 480px) {
+
+    .flex {
+      flex-direction: column;
+      gap: 15px;
+    }
+
+    .darkblue,
+    .white {
+      width: 100%;
+      box-sizing: border-box;
+    }
+
+    .darkblue .collapsible, .white .collapsible {
+      width: 90%;
+      margin: 10px auto;
+      padding: 14px;
+      font-size: 16px;
+    }
+
+    .content {
+      font-size: 16px;
+      margin: 15px;
+      padding: 10px;
+    }
+
+}
+/*End of @media styling for phones and cellular devices*/

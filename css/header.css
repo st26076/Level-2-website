@@ -1,0 +1,185 @@
+/*Links to the font from Google Fonts*/
+@import url('https://fonts.googleapis.com/css2?family=Oleo+Script:wght@400;700&display=swap');
+/*End of list to Google Fonts*/
+
+
+/*Navigation (nav) Styling*/
+nav {
+  background-color:#100c63;
+  opacity: 90%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  position: sticky;
+  top: 0;
+  z-index: 999;
+}
+
+
+nav li {
+  display: inline-flex;
+  margin-left: 85px;
+  margin-right:85px;
+  font-size: 20px;
+  font-weight: bold;
+  font-family: "Oleo Script", system-ui;
+}
+
+.current-page {
+  font-size:23px;
+  text-decoration: underline;
+  text-decoration-color: white;
+  text-decoration-thickness: 1.5px;
+}
+
+a{
+  color: white;
+  text-decoration: none;
+}
+
+a:hover {
+  transform: scale(1.15);
+  text-decoration: underline;
+  text-decoration-thickness: 2px; 
+  transition: transform 0.75s ease-in-out;
+}
+/*End of Navigation Styling*/
+
+
+/*Header Styling, including the hero image and main heading*/
+header {
+  position: relative;
+  height: 350px;
+  overflow: hidden;
+}
+
+.hero-img {
+  height: 100%;
+  width:100%;
+  object-fit: cover;
+  filter: brightness(60%);
+}
+
+.main-header {
+  position: absolute;
+  top: 30%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  white-space: nowrap;
+}
+/*End of header styling*/
+
+
+/*Footer styling*/
+footer .darkblue{
+  background-color:#100c63;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding:10px;
+}
+
+footer .white {
+  background-color:white;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding:10px;
+}
+
+footer ul {
+  margin: 0;
+  padding: 0;
+  text-align:center;
+  justify-content: space-between;
+}
+
+footer li {
+  display: inline-flex;
+  font-size: 17px;
+  font-weight: bold;
+  font-family: "Oleo Script", system-ui;
+}
+
+footer img {
+  height: 20px;
+  width: auto;
+  margin: 5px;
+}
+
+/*End of footer styling*/
+
+
+/*@media styling for tablets and iPads*/
+@media (max-width: 768px) {
+  nav ul {
+    padding: 0;
+    text-align: center;
+  }
+
+  nav li {
+    margin-left: 25px;
+    margin-right: 25px;
+    font-size: 18px;
+  }
+
+  header {
+    height: 280px;
+  }
+
+  .main-header {
+    font-size: 75px;
+    white-space: normal;
+    text-align: center;
+    width: 90%;
+  }
+
+  footer .darkblue, footer .white {
+    flex-direction: column;
+    gap: 10px;
+    text-align: center;
+  }
+
+  footer li {
+    font-size: 15px;
+  }
+
+  footer img {
+    height: 15px;
+    width: auto;
+  }
+
+}
+/*End of @media styling for tablets and iPads*/
+
+/*@media styling for phones and cellular devices*/
+@media (max-width: 480px) {
+  nav ul {
+    padding: 0;
+    text-align: center;
+  }
+
+  nav li {
+    font-size: 15px;
+  }
+
+  header {
+    height: 175px;
+  }
+
+  .main-header {
+    font-size: 60px;
+    width: 80%;
+  }
+
+  footer li {
+    display: block;
+    padding-top: 7px;
+    padding-bottom: 7px;
+    margin: 0px;
+    font-size: 13px;
+    white-space: nowrap;
+  }
+
+}
+/*End of @media styling for phones and cellular devices*/

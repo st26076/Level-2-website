@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Gallery - Sevynne</title>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <link rel="stylesheet" href="css/fonts.css"/>
+        <link rel="stylesheet" href="css/header.css"/>
+        <link rel="stylesheet" href="css/image.css"/>
+        <link rel="stylesheet" href="css/layout.css"/>
+    </head>
+    <body>
+        <nav>
+            <a href="index.html"><img class="logo" src="images/Sevynne - Logo.png"alt="Restaurant Logo"/></a>
+            <ul>
+                <li><a href="page2.html">Menu</a></li>
+                <li class="current-page"><a href="page3.html">Gallery</a></li>
+                <li><a href="page4.html">X-Tra</a></li>
+                <li><a href="page5.html">Find Us</a></li>
+            </ul>
+        </nav>
+        <header>
+            <img class="hero-img" src="images/Gallery_Hero-Image.png" alt="Hero Image - Diverse Food Dishes"/>
+            <h1 class="main-header">Gallery</h1>
+        </header>
+        <main>
+            <h1 class="blurb">View the Gallery below to see what our food looks like. <br>Make sure to see all our opitons so that you can find what you want:</h1>
+
+            <!--Image Slider Container-->
+            <div class="gallery">
+
+                <!--Full width images (numbered)-->
+                <div class="photos fade">
+                    <img src="images/gallery/1 - Gallery.png" style="width:100%">
+                </div>
+
+                <div class="photos fade">
+                    <img src="images/gallery/2 - Chinese veg.png" style="width:100%">
+                </div>
+
+                <div class="photos fade">
+                    <img src="images/gallery/3 - Chinese nonveg.png" style="width:100%">
+                </div>
+
+                <div class="photos fade">
+                    <img src="images/gallery/4 - Japanese veg.png" style="width:100%">
+                </div>
+                
+                <div class="photos fade">
+                    <img src="images/gallery/5 - Japanese nonveg.png" style="width:100%">
+                </div>
+
+                <div class="photos fade">
+                    <img src="images/gallery/6 - Indian veg.png" style="width:100%">
+                </div>
+
+                <div class="photos fade">
+                    <img src="images/gallery/7 - Indian nonveg.png" style="width:100%">
+                </div>
+
+                <div class="photos fade">
+                    <img src="images/gallery/8 - Italian veg.png" style="width:100%">
+                </div>
+
+                <div class="photos fade">
+                    <img src="images/gallery/9 - Italian nonveg.png" style="width:100%">
+                </div>
+
+                <div class="photos fade">
+                    <img src="images/gallery/10 - Mexican veg.png" style="width:100%">
+                </div>
+
+                <div class="photos fade">
+                    <img src="images/gallery/11 - Mexican nonveg.png" style="width:100%">
+                </div>
+
+                <div class="photos fade">
+                    <img src="images/gallery/12 - American veg.png" style="width:100%">
+                </div>
+
+                <div class="photos fade">
+                    <img src="images/gallery/13 - American nonveg.png" style="width:100%">
+                </div>
+
+                <div class="photos fade">
+                    <img src="images/gallery/14 - NZ veg.png" style="width:100%">
+                </div>
+
+                <div class="photos fade">
+                    <img src="images/gallery/15 - NZ nonveg.png" style="width:100%">
+                </div>
+
+                <!--Next and Back arrow buttons-->
+                <a id="prev" onclick="plusPhotos(-1)">&#10094;</a>
+                <a id="next" onclick="plusPhotos(1)">&#10095;</a>
+            </div>
+            <br>
+            <!-- The dots/circles -->
+            <div style="text-align:center">
+                <span class="dot" onclick="currentPhotos(1)"></span>
+                <span class="dot" onclick="currentPhotos(2)"></span>
+                <span class="dot" onclick="currentPhotos(3)"></span>
+                <span class="dot" onclick="currentPhotos(4)"></span>
+                <span class="dot" onclick="currentPhotos(5)"></span>
+                <span class="dot" onclick="currentPhotos(6)"></span>
+                <span class="dot" onclick="currentPhotos(7)"></span>
+                <span class="dot" onclick="currentPhotos(8)"></span>
+                <span class="dot" onclick="currentPhotos(9)"></span>
+                <span class="dot" onclick="currentPhotos(10)"></span>
+                <span class="dot" onclick="currentPhotos(11)"></span>
+                <span class="dot" onclick="currentPhotos(12)"></span>
+                <span class="dot" onclick="currentPhotos(13)"></span>
+                <span class="dot" onclick="currentPhotos(14)"></span>
+                <span class="dot" onclick="currentPhotos(15)"></span>
+            </div>
+        </main>
+        <footer class="darkblue">
+            <ul>
+                <li> <img src="images/Address-Darkblue.png" alt="Location Logo"/>1-7 The Strand, Takapuna, Auckland 0622</li>
+                <li> <img src="images/Phone-Darkblue.png" alt="Phone Logo"/>+12 34 567 890</li>
+                <li> <img src="images/Mail-Darkblue.png" alt="Mail Logo"/>st26076@ormiston.school.nz</li>
+            </ul>  
+        </footer>
+        <script src="js-elements.js"></script>
+    </body>
+</html>

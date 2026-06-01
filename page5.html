@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Find Us - Sevynne</title>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <link rel="stylesheet" href="css/fonts.css"/>
+        <link rel="stylesheet" href="css/header.css"/>
+        <link rel="stylesheet" href="css/image.css"/>
+        <link rel="stylesheet" href="css/layout.css"/>
+        <link rel="stylesheet" href="css/contact.css"/>
+    </head>
+    <body>
+        <nav>
+            <a href="index.html"><img class="logo" src="images/Sevynne - Logo.png" alt="Restaurant Logo"/></a>
+            <ul>
+                <li><a href="page2.html">Menu</a></li>
+                <li><a href="page3.html">Gallery</a></li>
+                <li><a href="page4.html">X-Tra</a></li>
+                <li class="current-page"><a href="page5.html">Find Us</a></li>
+            </ul>
+        </nav>
+        <header>
+            <img class="hero-img" src="images/Find_Us_Hero-Image.png" alt="Hero Image - Diverse Food Dishes"/>
+            <h1 class="main-header">Find Us</h1>
+        </header>
+        <main class="FindUs">
+            <!--Information About Us-->
+            <div class="flex">
+                <div>
+                    <h1>CEO</h1>
+                    <p>Hi, I am Alisha, and cooking has always been a passion of mine. I love how food not only nourishes the soul, but also brings people together and allows us to experience different cultures in a meaningful way.<br> This passion inspired me to create Sevynne, a restaurant that celebrates seven cuisines: Chinese, Japanese, Indian, Italian, Mexican, and New Zealand. The name Sevynne reflects both the number of cuisines and the idea of unity in diversity, bringing flavours from around the world to one table.<br> For me, Sevynne is more than just a restaurant, it is a place where people can connect, explore, and experience the world through food! </p>
+                </div>
+
+                <div>
+                    <h1>Website Designer</h1>
+                    <p>Hi, I am Hamsika, the designer of this website. Coding and designing have always been one of my deepest interests as it not only provides a flatform for us to use, but also website that can stregthen our restaurant and brand, Sevynne.<br>When Alisha first reached out to me to create a website for her resaturant to help the customers, I was more than happy to help out. By designing and bringing the website for Sevynne to life, I aimed to give a warm, vibrant welcome, just like the restaurant itself.<br> Whether you are browsing our selection of dishes or learning more about our background, I hope you enjoy our journey with us.</p>
+                </div>
+            </div>
+
+            <!--Find Us-->
+            <div class="flex darkblue">
+                <div>
+                    <h1>Follow Us</h1>
+                    <p>Follow us on<br>Facebook, Instagram, and TikTok<br>to never miss any updates!</p>
+                    <ul>
+                        <li> <img src="images/Contact - Facebook.png" alt="Facebook Logo"> <a href="https://www.facebook.com/">https://www.facebook.com/</a></li>
+                        <li> <img src="images/Contact - Instagram.png" alt="Instagram Logo"> <a href="https://www.instagram.com/">https://www.instagram.com/</a></li>
+                        <li> <img src="images/Contact - TikTok.png" alt="TikTok Logo"> <a href="https://www.tiktok.com/">https://www.tiktok.com/</a></li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h1>Find Us</h1>
+                    <p>Opening Hours: <br>Mon-Fri: 8AM - 10PM <br>Sat-Sun: 9AM - 11PM</p>
+                    <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3195.2314724271387!2d174.77332189999998!3d-36.789000200000004!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x6d0d390de8a87501%3A0xef475f39c4a17a78!2sSeven%20Hills%20Cafe%2C%20Restaurant%20and%20Bar!5e0!3m2!1sen!2snz!4v1776567919937!5m2!1sen!2snz" width="450" height="450" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>                </div>
+            </div>
+        
+
+            <!--Contact Us-->
+            <div class="flex">
+                <div>
+                    <h1>Contact Us</h1>
+                    <!--Interactive Email JavaScript-->
+                    <form action="mailto:st26076@ormiston.school.nz" method="post" enctype="text/plain">
+
+                        <label for="name">Name: </label><br>
+                        <input type="text" id="name" name="name" required><br>
+
+                        <label for="message">Message: </label><br>
+                        <textarea id="message" name="message" rows="6" cols="40" required></textarea><br>
+
+                        <button type="submit">Submit</button>
+                    </form>
+                </div>
+
+                <!-- A button to open the popup form -->
+                    <button class="open-button" onclick="openForm()">Sign Up for Perks & Deals!</button>
+                <!-- The form -->
+                <div class="form-popup" id="myForm">
+                    <form action="/action_page.php" class="form-container">
+                        <h1>Sign Up or Login:</h1>
+
+                        <label for="email"><b>Email</b></label>
+                        <input type="text" placeholder="Enter Email" name="email" required>
+
+                        <label for="psw"><b>Password</b></label>
+                        <input type="password" placeholder="Enter Password" name="psw" required>
+
+                        <button type="submit" class="btn">Enter</button>
+                        
+                        <button type="button" class="btn cancel" onclick="closeForm()">Close</button>
+                    </form>
+                </div>
+            </div>
+        </main>
+        <footer class="darkblue">
+            <ul>
+                <li> <img src="images/Address-Darkblue.png" alt="Location Logo"/>1-7 The Strand, Takapuna, Auckland 0622</li>
+                <li> <img src="images/Phone-Darkblue.png" alt="Phone Logo"/>+12 34 567 890</li>
+                <li> <img src="images/Mail-Darkblue.png" alt="Mail Logo"/> st26076@ormiston.school.nz</li>
+            </ul>
+        </footer>
+        <script src="js-elements.js"></script>
+    </body>
+</html>
